@@ -4,6 +4,8 @@ Click directly on the vessel in the 3D view. Points go straight into the centerl
 
 ![3D Tracing layout](/images/mocha/tracing-layout.png)
 
+From v3.0.6, three yellow lines in the 3D view cross at the point the axial, sagittal and coronal slices go through; they move when you click or scroll on the slices.
+
 ## Trace in 3D {#create}
 
 ::: steps
@@ -39,14 +41,14 @@ Select **one** segment and click **Cross** — see [Contour labeling](./contour-
 ::: details Control column, top to bottom
 | Control | Role |
 | --- | --- |
-| **Display:** | Active sequence for MPR, 3D and edits |
-| **Heatmap**, **Opacity**, *Translucent / Isosurface*, *Soft* | Optional segmentation overlay (display only) |
-| **CENTERLINE: New / Existing** | *Commit to 3D* adds a segment, or replaces the selected one |
+| **Display:** | Active sequence for MPR, 3D and edits. A time slider appears next to it for a [DCE sequence](./dce#import) |
+| **Heatmap**, **×**, **Opacity** | Optional segmentation overlay, display only ([Heatmap to centerline](./heatmap)) |
+| **Centerline: New / Existing** | *Commit to 3D* adds a segment, or replaces the selected one |
 | **1 Draw points: 2D / 3D** | Edit the 2D draft on the slices / click points in the 3D view |
+| **Commit to 3D** (orange cube) | Write the 2D draft into the centerline (≥ 2 points) |
 | **2 Insert Points** *(Existing only)* | [Anchor Insert](./2d-editing#anchor-insert) |
 | **3 Select** *(Existing only)* | Hover priority between key points and dense points (`Ctrl` + `D`) |
-| **BASE / VWI** + **Generate** *(New only)* | Auto-fit the 2D draft |
-| **Commit to 3D** | Write the 2D draft into the centerline (≥ 2 points) |
+| **BASE / VWI** + **Generate** *(New only)* | Find the path along the vessel from the 2D draft ([what it does](./2d-editing#generate)) |
 | **Cross** | Open the selected vessel in *Contour Labeling* |
 
 Menus: **Tracing → Add Vessel Type**, **Tracing → To Key Point Based**, **Tracing → Comparison** ([compare tool](./compare)).

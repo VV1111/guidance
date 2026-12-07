@@ -18,6 +18,11 @@ Where to find MOCHA+ on the lab servers, and what changed between versions: [Ver
 | 4 | Draw lumen and outer wall on the cross-sections | **Cross** → *Contour Labeling* | [Contour labeling](./contour-labeling) |
 | 5 | Save the centerline | `Ctrl` + `S` | [below](#save) |
 
+Two more walk-throughs:
+
+- [Heatmap to centerline](./heatmap) — load a segmentation as an overlay, trace the vessel through it, check it in 3D and in the straightened view.
+- [DCE analysis](./dce) — import and register a DCE series with the case, compute vp / Ktrans maps and read them on the vessel wall.
+
 ![MOCHA+ main interface: control column on the left, 3D view in the centre, MPR views around it](/images/mocha/main-interface.png)
 *3D Tracing tab: control column (left), straightened view, 3D / MPR views, vessel labels (right).*
 
