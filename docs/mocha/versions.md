@@ -7,6 +7,7 @@ The version number is shown in the MOCHA+ title bar, e.g. *[MOCHA+ v3.0.6] 3D Ve
 | Version | Server | Location |
 | --- | --- | --- |
 | MOCHA+ v3.0.6 | 39 | `G:\zhiwei\projects\tool\MOCHA_GUI\output` |
+| MOCHA+ v3.0.6 | 46 | `D:\Zhiwei\tool` |
 | MOCHA+ v3.0.5 | 39 | `G:\zhiwei\projects\tool\MOCHA_GUI\output` |
 | MOCHA+ v3.0.5 | 46 | `D:\Zhiwei\tool` |
 
